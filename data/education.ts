@@ -9,7 +9,9 @@ export type Education = {
 	achievements: string[];
 };
 
-// Follows Samuel's resume (resume.tex), plus Foothill College. No coursework on the site.
+export const uciExpectedGraduation = 'Expected Dec 2027';
+
+// Follows the published resume, plus Foothill College. No coursework on the site.
 export const education: Education[] = [
 	{
 		degree: 'Bachelor of Science',
@@ -17,7 +19,7 @@ export const education: Education[] = [
 		institution: 'University of California, Irvine',
 		location: 'Irvine, CA',
 		startDate: 'Sep 2025',
-		endDate: 'Expected Jun 2027',
+		endDate: uciExpectedGraduation,
 		gpa: '3.61/4.0',
 		achievements: ['Electrical Engineering Scholarship, 2026-2027'],
 	},
