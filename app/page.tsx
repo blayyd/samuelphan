@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { LedDisplay, SpecTable, buttonClass, ButtonContent } from '@/components/ee';
 import { HomeHero } from '@/components/site/HomeHero';
+import { uciExpectedGraduation } from '@/data/education';
 import { experiences } from '@/data/experience';
 import { siteConfig } from '@/data/site-config';
 
@@ -33,7 +34,7 @@ export default function HomePage() {
 						</p>
 						<SpecTable
 							rows={[
-								['Education', 'B.S. Electrical Engineering, UC Irvine — 2027'],
+								['Education', `B.S. Electrical Engineering, UC Irvine — ${uciExpectedGraduation}`],
 								[latest.endDate === 'Present' ? 'Now' : 'Previously', 'CMOS image sensor intern, OmniVision'],
 								['Also', 'NASA Community College Aerospace Scholars'],
 								['Before that', 'Resold sneakers + more, 2019–2024'],
