@@ -13,7 +13,7 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
 	const cat = categoryFromSlug(Array.isArray(raw) ? raw[0] : raw);
 	return {
 		title: cat ? `projects · ${cat}` : 'projects',
-		description: 'Project index: a vision-guided 6-axis robotic arm, an edge-AI fall detector, a 5× faster 3D printer and a concurrent Go automation tool.',
+		description: 'Project index: an autonomous quadcopter, a vision-guided 6-axis robotic arm, an edge-AI fall detector, a 5× faster 3D printer and a concurrent Go automation tool.',
 		alternates: { canonical: '/projects' },
 	};
 }
