@@ -33,6 +33,23 @@ export type Project = {
 // Content follows Samuel's resume (resume.tex).
 export const projects: Project[] = [
 	{
+		title: 'Autonomous Quadcopter',
+		slug: 'autonomous-quadcopter',
+		category: 'robotics',
+		dates: 'Sep 2026 – Present',
+		description: 'A UC Irvine team quadcopter project featuring GPS waypoint flight and a caged LLM-triggered landing demonstration.',
+		intro: 'Our UC Irvine team built a quadcopter that flew a three-waypoint GPS mission with ArduPilot. I integrated an Orange Pi Zero 3W with the flight controller and demonstrated an LLM-triggered landing without pilot input in a caged test.',
+		points: ['GPS-guided waypoint flight with ArduPilot', 'Orange Pi Zero 3W companion computer', 'LLM-triggered landing demonstrated in a flight cage'],
+		stats: [['3', 'waypoints']],
+		role: 'Team project',
+		image: '/quadcopter-hardware.webp',
+		fit: 'cover',
+		badge: 'UCI EECS 195',
+		tags: ['Robotics', 'ArduPilot', 'Embedded Linux', 'MAVLink'],
+		gallery: ['/quadcopter-team.webp'],
+		captions: ['Hardware close-up', 'UC Irvine quadcopter team'],
+	},
+	{
 		title: 'Vision-Guided 6-Axis Robotic Arm',
 		slug: 'arctos-robotic-arm',
 		category: 'robotics',
